@@ -882,7 +882,7 @@ function render(){
 
   $("tLsp").textContent = lsp.bound ? (lsp.framework || "已连接") : "共享文件";
   $("tLsp").className = "v small " + (lsp.bound ? "ok" : ((S.hooks && S.hooks.reportedAt) ? "ok" : "warn"));
-  const etaLabel = eta.packageName === "io.github.mangi.eta.coexist" ? "Eta Flat" : "Eta";
+  const etaLabel = eta.packageName === "com.nanan.eta.coexist" ? "Eta Flat" : "Eta";
   const tlist = (eta.targets || []).filter(t => t.installed);
   if(tlist.length > 1){
     $("targetSwitch").style.display = "";

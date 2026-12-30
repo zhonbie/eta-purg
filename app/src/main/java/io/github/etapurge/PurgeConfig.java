@@ -22,9 +22,9 @@ public final class PurgeConfig {
     public static final String GROUP = "eta_purge";
 
     /** 目标应用（Eta 原版）。 */
-    public static final String TARGET_PACKAGE = "io.github.mangi.eta";
+    public static final String TARGET_PACKAGE = "com.nanan.eta";
     /** 二改版 Eta（eta-flat）的共存包名。 */
-    public static final String TARGET_PACKAGE_COEXIST = "io.github.mangi.eta.coexist";
+    public static final String TARGET_PACKAGE_COEXIST = "com.nanan.eta.coexist";
     /** 全部受支持的目标包名：原版 Eta 与二改版 eta-flat。 */
     public static final String[] TARGET_PACKAGES = {TARGET_PACKAGE, TARGET_PACKAGE_COEXIST};
 

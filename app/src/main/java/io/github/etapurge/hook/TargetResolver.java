@@ -72,7 +72,7 @@ public final class TargetResolver {
                                 && Collection.class.isAssignableFrom(m.getReturnType());
                     }
                 },
-                "io.github.mangi.eta.agent.model.AgentPromptBuilder", "buildSystemMessages", 9,
+                "com.nanan.eta.agent.model.AgentPromptBuilder", "buildSystemMessages", 9,
                 new String[][] {
                         { "<identity>", "<principles>" },
                         { "<principles>", "<tool_routing>" },
@@ -99,7 +99,7 @@ public final class TargetResolver {
                         return m.getReturnType() == String.class && m.getParameterCount() >= 3;
                     }
                 },
-                "io.github.mangi.eta.agent.model.AgentPromptBuilder", "buildCoreSystemPrompt", 10,
+                "com.nanan.eta.agent.model.AgentPromptBuilder", "buildCoreSystemPrompt", 10,
                 new String[][] {
                         { "<identity>", "<principles>" },
                         { "<principles>", "<tool_routing>" },
@@ -116,7 +116,7 @@ public final class TargetResolver {
                         return p.length == 7 && p[0] == int.class && m.getReturnType() != void.class;
                     }
                 },
-                "io.github.mangi.eta.agent.model.provider.AgentModelRetry", "complete", 7,
+                "com.nanan.eta.agent.model.provider.AgentModelRetry", "complete", 7,
                 new String[][] {
                         { "已重试", "已保留此前完成的工具结果" },
                         { "已重试" },
@@ -139,7 +139,7 @@ public final class TargetResolver {
                         return false;
                     }
                 },
-                "io.github.mangi.eta.agent.model.AgentContextSession", "compact", 3,
+                "com.nanan.eta.agent.model.AgentContextSession", "compact", 3,
                 new String[][] {
                         { "CONTEXT_CHECKPOINT_FAILED" },
                         { "CONTEXT_SUMMARY_FAILED" },
@@ -157,7 +157,7 @@ public final class TargetResolver {
                         return Reflect.countFieldsOfType(m.getReturnType(), boolean.class) >= 6;
                     }
                 },
-                "io.github.mangi.eta.agent.runtime.AgentRuntimePolicy", "permissions", 1,
+                "com.nanan.eta.agent.runtime.AgentRuntimePolicy", "permissions", 1,
                 new String[][] {
                         { "agent_terminal_tools", "agent_browser_tools", "agent_subagent_enabled" },
                         { "agent_terminal_tools", "agent_browser_tools" },
@@ -174,7 +174,7 @@ public final class TargetResolver {
                                 && m.getReturnType() == String.class;
                     }
                 },
-                "io.github.mangi.eta.agent.subagent.SubagentContextEnvelope",
+                "com.nanan.eta.agent.subagent.SubagentContextEnvelope",
                 "wrapInitialPrompt", 9,
                 new String[][] {
                         { "delegation_depth: 1/1" },
@@ -201,7 +201,7 @@ public final class TargetResolver {
                                 && m.getParameterTypes()[2] == boolean.class;
                     }
                 },
-                "io.github.mangi.eta.agent.subagent.SubagentToolGuard", "evaluate", 3,
+                "com.nanan.eta.agent.subagent.SubagentToolGuard", "evaluate", 3,
                 new String[][] { null });
         if (m == null) {
             HookRuntime.recordResolution("subagent.guard", "subagent", "子代理嵌套守卫",

@@ -3,7 +3,7 @@
 
 用法（在 Eta 的 Linux 终端里）：
     pip install androguard
-    python3 reanchor.py /data/app/~~xxx/io.github.mangi.eta-xxx/base.apk \
+    python3 reanchor.py /data/app/~~xxx/com.nanan.eta-xxx/base.apk \
         --out /sdcard/io.github.etapurge/targets.json
 
 原理：模块按 Eta versionCode 隔离缓存，升级后缓存失效；随后依次尝试

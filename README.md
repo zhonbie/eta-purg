@@ -2,7 +2,7 @@
 
 > **来源说明**
 >
-> - **目标应用**：[Eta](https://github.com/Mangi-11/Eta)（`io.github.mangi.eta`），作者 **Mangi-11 / 蛮吉**，
+> - **目标应用**：[Eta](https://github.com/Mangi-11/Eta)（`com.nanan.eta`），作者 **Mangi-11 / 蛮吉**，
 >   以 **GPL-3.0** 发布。本模块是面向 Eta 的**第三方扩展**，与 Eta 官方无隶属或背书关系，
 >   仅在运行时通过 LSPosed 注入，**不包含、不修改 Eta 的代码**。
 > - **破甲插件来源**：[dsh-purge Community](https://github.com/kingcharleslzy-ai/dsh-purge)，
@@ -11,7 +11,7 @@
 >   Eta 的提示词文本重写适配；**未包含其红队（演练台/证据库/评分）模块**。
 > - 若你是上述任一项目的作者并认为此处署名或使用方式需要调整，欢迎提出，我们会及时修改。
 
-面向 [Eta](https://github.com/Mangi-11/Eta)（`io.github.mangi.eta`）与 [Eta Flat](https://github.com/ZhengNan-dev/eta-flat)（`io.github.mangi.eta.coexist`）的 LSPosed 模块：
+面向 [Eta](https://github.com/Mangi-11/Eta)（`com.nanan.eta`）与 [Eta Flat](https://github.com/ZhengNan-dev/eta-flat)（`com.nanan.eta.coexist`）的 LSPosed 模块：
 给 Eta 注入破甲提示词与 56 项文本清洗规则，并提供拒绝重试、压缩兜底、内置状态页与自更新。
 
 - 模块包名：`io.github.etapurge`
@@ -21,7 +21,7 @@
 
 ## ⭐ 1.8.1 更新（重要更新，请务必更新）
 
-- **新增 Eta Flat 支持**：作用域同时支持 `io.github.mangi.eta` 与 `io.github.mangi.eta.coexist`，
+- **新增 Eta Flat 支持**：作用域同时支持 `com.nanan.eta` 与 `com.nanan.eta.coexist`，
   两个应用可同时安装、在状态页切换查看；提示词 / 重试 / 压缩 / 权限四个注入点在 Eta Flat 上实测全部命中。
 - **上游规则可点了更新**：检测到 dsh-purge 规则变化后一键同步（下载 → 抽取 → 合并去重 → 备份 → 替换规则包）。
 - **命中累计持久化**：清洗命中写入 `patch-stats-<包名>.json`，重启 Eta / 重开模块不清零，可手动清零。
@@ -43,14 +43,14 @@
 | 自更新 | 读取本仓库 Releases，校验后提交系统安装 |
 | 状态页 | 锚点解析、Hook 状态、补丁命中数、诊断导出 |
 | 自适配 | Eta 升级后重新生成锚点映射，无需重编模块 |
-| Eta Flat 适配 | 同时支持 Eta 4.0.2 与 Eta Flat 4.7.2（`io.github.mangi.eta.coexist`），两者可共存安装 |
+| Eta Flat 适配 | 同时支持 Eta 4.0.2 与 Eta Flat 4.7.2（`com.nanan.eta.coexist`），两者可共存安装 |
 | 上游规则同步 | 检测 dsh-purge 规则变化后一键同步并替换本地规则包 |
 
 ## 安装
 
 1. 在 Releases 下载最新的 `etapurge-<版本>.apk`。
-2. 安装后在 LSPosed 中启用 **Eta Purge**：作用域勾选 `io.github.mangi.eta`（Eta）
-   和/或 `io.github.mangi.eta.coexist`（Eta Flat）。
+2. 安装后在 LSPosed 中启用 **Eta Purge**：作用域勾选 `com.nanan.eta`（Eta）
+   和/或 `com.nanan.eta.coexist`（Eta Flat）。
 3. 强停 Eta / Eta Flat 再打开，然后打开 Eta Purge 查看状态（安装了多个时在状态页切换目标）。
 
 未连接 LSPosed 服务通道也**不影响使用**：配置与状态走共享文件同步。

@@ -17,7 +17,7 @@ import io.github.libxposed.api.XposedModuleInterface.PackageReadyParam;
 /**
  * Eta Purge 模块入口（libxposed API 102）。
  *
- * <p>作用域：io.github.mangi.eta（原版 Eta）与 io.github.mangi.eta.coexist（二改版
+ * <p>作用域：com.nanan.eta（原版 Eta）与 com.nanan.eta.coexist（二改版
  * eta-flat 共存包）。仅在目标主进程安装 Prompt / 重试 / 压缩 / 权限 / 子代理相关 Hook；
  * :voice、:recognition 等辅助进程只读取配置，不安装 Hook。</p>
  */

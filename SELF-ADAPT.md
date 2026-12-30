@@ -12,13 +12,13 @@
 
 1. 读 /sdcard/io.github.etapurge/hook-status.json，列出 targets 里 state=missing 的项；
 2. 找到本机 Eta 的 APK：
-   pm path io.github.mangi.eta   # 或 ls /data/app/*/io.github.mangi.eta-*/base.apk
+   pm path com.nanan.eta   # 或 ls /data/app/*/com.nanan.eta-*/base.apk
 3. 运行：pip install androguard
    python3 tools/reanchor.py <上一步的 base.apk> \
        --out /sdcard/io.github.etapurge/targets.json
    脚本会按“参数个数 + 返回类型 + 字符串锚点”自动定位 5 个目标并写 JSON；
 4. 输出里若出现 [MISS]，把 targets.json 与 hook.log 一起交给我；
-5. 全部 [OK] 后：强停 Eta（am force-stop io.github.mangi.eta）再打开，
+5. 全部 [OK] 后：强停 Eta（am force-stop com.nanan.eta）再打开，
    读 hook-status.json 确认每个 target 的 source 变成 override、state 是 installed；
 6. 发一条对话，确认 hook.log 出现 prompt.inject.applied 或 request.inject.applied。
 ```
@@ -35,7 +35,7 @@ sh /sdcard/io.github.etapurge/repair.sh
 ```
 
 脚本做四件事：检查 APK → 缺依赖就 `pip install androguard` → 生成 `targets.json` →
-`am force-stop io.github.mangi.eta`。Eta 只需执行这一条命令，不需要理解 Hook 原理。
+`am force-stop com.nanan.eta`。Eta 只需执行这一条命令，不需要理解 Hook 原理。
 
 ## 未处于注入状态时也能做吗
 
@@ -47,7 +47,7 @@ sh /sdcard/io.github.etapurge/repair.sh
 | 步骤 | 需要的权限 | 与注入状态的关系 |
 | --- | --- | --- |
 | 读 `hook-status.json` | 存储读 | 无关 |
-| `pm path io.github.mangi.eta` | shell/普通 | 无关 |
+| `pm path com.nanan.eta` | shell/普通 | 无关 |
 | `pip install androguard` | 网络 | 无关 |
 | 跑 `reanchor.py` 生成 JSON | 存储写 | 无关 |
 | `am force-stop` | shell/root | 无关 |

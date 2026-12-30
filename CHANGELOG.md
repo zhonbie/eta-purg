@@ -2,11 +2,11 @@
 
 ## 1.8.1（二改版适配 + 上游规则同步）
 
-> 适配二改项目 [eta-flat](https://github.com/ZhengNan-dev/eta-flat)（应用名 Eta Flat，共存包名 `io.github.mangi.eta.coexist`）。
+> 适配二改项目 [eta-flat](https://github.com/ZhengNan-dev/eta-flat)（应用名 Eta Flat，共存包名 `com.nanan.eta.coexist`）。
 
 ### 多目标包
 
-- 作用域新增 `io.github.mangi.eta.coexist`：`scope.list`、`AndroidManifest` 的 `queries`、模块入口判断同步放开。
+- 作用域新增 `com.nanan.eta.coexist`：`scope.list`、`AndroidManifest` 的 `queries`、模块入口判断同步放开。
 - `PurgeConfig` 增加 `TARGET_PACKAGES`、`isTargetPackage()`、`isTargetMainProcess()`、`basePackage()`；子进程（`:voice` 等）仍只读配置不装 Hook。
 - 状态/日志/配置目录、规则目录、广播回传、启动目标、版本显示全部改为跟随实际注入的包，不再写死原版包名。
 - UI 侧同时探测两个包，优先展示最近上报状态的那个；`targets` 字段列出各包是否安装与版本。
@@ -66,7 +66,7 @@
 
 - 修复总开关关掉后子功能仍生效：三处钩子漏检总开关，已统一加门禁。
 - 修复拒绝重试静默失效：`cause` 为 null 时抛 NPE 吞掉真实异常。
-- 修复规则读不到 Eta 侧最新数据：候选目录漏了 `io.github.mangi.eta/files`。
+- 修复规则读不到 Eta 侧最新数据：候选目录漏了 `com.nanan.eta/files`。
 
 ### 性能与资源
 
@@ -86,7 +86,7 @@
 
 ### LSPosed 作用域
 
-- 新增 `scope.list`（`io.github.mangi.eta`）：LSPosed 显示为推荐作用域，不锁定。
+- 新增 `scope.list`（`com.nanan.eta`）：LSPosed 显示为推荐作用域，不锁定。
 - 补全 `module.prop` 的 `name`/`description`/`author`/`version`/`versionCode`。
 
 ### 更新页

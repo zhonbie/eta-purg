@@ -21,10 +21,10 @@ public final class RuleStore {
     private static final String[] DIRS = {
             // 注入进程跑在 Eta uid 下，只能写 Eta 自己的外部目录；
             // 这里必须把该目录排在前面，否则永远命中模块目录里的旧快照。
-            "/sdcard/Android/data/io.github.mangi.eta/files",
-            "/storage/emulated/0/Android/data/io.github.mangi.eta/files",
-            "/sdcard/Android/data/io.github.mangi.eta.coexist/files",
-            "/storage/emulated/0/Android/data/io.github.mangi.eta.coexist/files",
+            "/sdcard/Android/data/com.nanan.eta/files",
+            "/storage/emulated/0/Android/data/com.nanan.eta/files",
+            "/sdcard/Android/data/com.nanan.eta.coexist/files",
+            "/storage/emulated/0/Android/data/com.nanan.eta.coexist/files",
             ConfigSync.SHARED_CONFIG_DIR,
             ConfigSync.SHARED_CONFIG_DIR_ALT,
             "/sdcard/io.github.etapurge",

@@ -100,7 +100,7 @@ def main():
         scope = [x.strip() for x in
                  z.read("META-INF/xposed/scope.list").decode().splitlines() if x.strip()]
         # 1.9.0 起同时支持二改版 eta-flat 的共存包名
-        allowed = ["io.github.mangi.eta", "io.github.mangi.eta.coexist"]
+        allowed = ["com.nanan.eta", "com.nanan.eta.coexist"]
         if scope != allowed:
             errors.append(f"scope.list 内容异常: {scope}（应为 {allowed}）")
 
